@@ -1,0 +1,21 @@
+img{
+    width: 150px;
+    height: auto; 
+}
+body{
+    background-color: rgb(8, 8, 8);
+}
+table{
+    font-size: large;
+    background-color: aliceblue;
+}
+div {
+width: 500px;
+height: auto;
+background-color: rgb(255, 140, 0);
+padding: 50px;
+border: 10px solid rgb(255, 255, 255);
+position: relative;
+left:650px;
+top:135px;
+}
